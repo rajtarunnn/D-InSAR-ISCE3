@@ -26,6 +26,38 @@ The temporal baseline between the two acquisitions is 12 days.
 
 The original RSLC scenes were spatially subsetted over the Langtang region to reduce the data volume and focus processing on the area of interest.
 
+## Spatial Subsetting of NISAR RSLC Data
+
+The original NISAR RSLC scenes were spatially subsetted to extract the area covering the Langtang region of Nepal. This reduced the data volume and restricted processing to the region of interest.
+
+The subset extents are represented by azimuth and range pixel indices, along with their corresponding geographic bounding coordinates.
+
+| Parameter | Reference RSLC (19 August 2026) | Secondary RSLC (31 August 2026) |
+|---|---:|---:|
+| Azimuth start index | 11145 | 10862 |
+| Azimuth end index | 15764 | 15387 |
+| Range start index | 16047 | 16047 |
+| Range end index | 21503 | 21503 |
+| Minimum Latitude | 28.152334° N | 28.153903° N |
+| Maximum Latitude | 28.396873° N | 28.394791° N |
+| Minimum Longitude | 85.346926° E | 85.347506° E |
+| Maximum Longitude | 85.667876° E | 85.667316° E |
+| Coordinate Reference System | EPSG:4326 | EPSG:4326 |
+
+The resulting subset files are:
+
+**Reference RSLC (19 August 2026):**
+
+`NISAR_L1_PR_RSLC_028_098_A_016_4005_DHDH_A_20260819T233918_20260819T233953_P05023_N_F_J_001_subset_az11145-15764_rg16047-21503.h5`
+
+**Secondary RSLC (31 August 2026):**
+
+`NISAR_L1_PR_RSLC_029_098_A_016_4005_DHDH_A_20260831T233918_20260831T233952_P05023_N_F_J_001_subset_az10862-15387_rg16047-21503.h5`
+
+Both acquisitions use the same range-index interval, while their azimuth-index intervals differ slightly.
+
+Note: The geographic coordinates represent the minimum and maximum latitude and longitude of the subset bounding polygons. They describe the approximate geographic extent, not a rectangular footprint.
+
 ## DEM Preparation
 
 A Digital Elevation Model (DEM) was prepared for the study area and used during interferometric processing and geocoding.

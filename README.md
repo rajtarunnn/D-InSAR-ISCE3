@@ -78,7 +78,7 @@ Note: The original DEM product and the specific geoid model used for the convers
 The repository contains the configuration files, processing scripts, and Python codes used in the tutorial.
 
 - config/       : ISCE3 workflow configuration files
-- Data/         : DEM, Reference and secondary RSLC subsets
+- Data/         : DEM subset
 - Codes/      : Python scripts for data inspection, visualization, and analysis
 
 ## Processing Workflow

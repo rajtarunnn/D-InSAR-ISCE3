@@ -4,7 +4,7 @@
 
 This repository provides a practical tutorial on processing NISAR L-band Repeat-pass Single Look Complex (RSLC) data using ISCE3.
 
-The tutorial demonstrates the generation of interferometric products over the Langtang region of Nepal using two NISAR acquisitions. It covers RSLC data inspection and subsetting, DEM preparation, interferometric processing, and visualization and analysis of the resulting products.
+The tutorial demonstrates the generation of interferometric products over the Langtang region of Nepal using two NISAR acquisitions. It covers RSLC data and DEM inspection, interferometric processing, and visualization of the resulting products.
 
 This tutorial was presented at the IEEE GRSS NISAR Winter School 2026, held at IIT Indore, India.
 
